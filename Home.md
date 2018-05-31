@@ -19,7 +19,7 @@ Sally (@skleinfeldt)  - US Eastern, UTC -4
 
 We use Slack channel and GitHub for discussions along with Hangouts for a face-to-face meeting every day at UTC 5:30.
 
-Also, we use [planning poker](https://en.wikipedia.org/wiki/Planning_poker) method to estimate the complexity of each individual task.
+Also, we use [planning poker](https://en.wikipedia.org/wiki/Planning_poker) method to estimate the complexity of each individual user story.
 
 ## Coding Time Period
 
