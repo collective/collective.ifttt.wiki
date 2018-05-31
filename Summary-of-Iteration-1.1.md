@@ -27,5 +27,5 @@ In short, repository collective.ifttt is all set up for continuous integration w
 ## Plans for next iteration
 
  - Preparing cookbook for guinea pigs to enable RSS on Plone site
- - Creation of the control panel to save ifttt's secret key
+ - Creation of the control panel to save IFTTT's secret key
  - Documentation for creating an IFTTT secret key and storing it in Plone site
