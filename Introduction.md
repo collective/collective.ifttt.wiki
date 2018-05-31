@@ -1,7 +1,7 @@
 ## Abstract
 Welcome to the collective.ifttt wiki! 
 
-This wiki would serve as the report of GSoC'18 work to Plone community and Google.
+This wiki would serve as the report of GSoC'18 work to Plone community and Google. 
 
 Summary of each iteration will be added here with time.
 
@@ -22,3 +22,7 @@ Sally (@skleinfeldt)  - US Eastern, UTC -4
 We use Slack channel and GitHub for discussions along with Hangouts for a face-to-face meeting every day at UTC 5:30.
 
 Also, we use [planning poker](https://en.wikipedia.org/wiki/Planning_poker) method to estimate the complexity of each individual task.
+
+## Coding Time Period
+
+14 May 2018 to 13th August 2018
