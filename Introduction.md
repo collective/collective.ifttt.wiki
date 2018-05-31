@@ -19,6 +19,6 @@ Sally (@skleinfeldt)  - US Eastern, UTC -4
 
 ## Modes of Communication
 
-We use Slack channel and GitHub issues for daily discussions and Hangouts for a face-to-face meeting every day at UTC 5:30.
+We use Slack channel and GitHub for discussions along with Hangouts for a face-to-face meeting every day at UTC 5:30.
 
-We use [planning poker](https://en.wikipedia.org/wiki/Planning_poker) method to estimate the complexity of each individual tasks.
+Also, we use [planning poker](https://en.wikipedia.org/wiki/Planning_poker) method to estimate the complexity of each individual tasks.
