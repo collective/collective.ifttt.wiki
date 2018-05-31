@@ -1,9 +1,7 @@
 ## Abstract
 Welcome to the collective.ifttt wiki! 
 
-This wiki would serve as the report of GSoC'18 work to Plone community and Google. 
-
-Summary of each iteration will be added here with time.
+This wiki would serve as the report of GSoC'18 work. Summary of each iteration will be added here with time.
 
 ## Team
 
