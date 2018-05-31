@@ -19,7 +19,7 @@ In short, repository collective.ifttt is all set up for continuous integration w
 
 ## Learnings
 
- - Best coding practices under Plone development while developing a new project
+ - Best coding practices under Plone development while developing a new add-on
  - Benefits of planning poker mechanism 
  - Workflow of Plone directory structure
  - Development alongside CI
