@@ -11,7 +11,7 @@
  - Created skeleton for the collective.ifttt package using plonecli
  - Included Travis for continuous integration
  - Created [readthedocs.org](https://collectiveifttt.readthedocs.io/en/latest/) account for continuous documentation build using sphinx
- - mountaineers.org and doaks.org have agreed to be guinea pigs for continuous demo testing 
+ - mountaineers.org and doaks.org have agreed to be guinea pigs for continuous demo testing of RSS feeds
  - Updated Readme of git with coveralls badges
  - Configured plone.recipe.codeanalysis check for Travis
 
