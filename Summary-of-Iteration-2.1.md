@@ -7,12 +7,12 @@
     - Configuring a Plone Site with an IFTTT Secret Key 
     - Home Page of documentation
  - [Story8](https://github.com/collective/collective.ifttt/issues/23): We have created an IFTTT control panel on Site Setup panel to save IFTTT's secret key. [PR](https://github.com/collective/collective.ifttt/pull/28)
- - Included upgrade setup to update configurations without(reinstalling the addon) 
- - Added test(unit) cases for Story8
+ - Included upgrade setup to update configurations without reinstalling the addon 
+ - Added tests for Story8
 
 
 ## Learnings
- - Plone testing fixtures
+ - Unit testing fixtures
  - Plone content rules
 
 ## Plans for next iteration
