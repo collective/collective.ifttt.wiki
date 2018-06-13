@@ -20,5 +20,5 @@
 
 
 ## Plans for next iteration
- - Finish tests for story9
- - Start with [story10](https://github.com/collective/collective.ifttt/issues/25)
+ - Finish tests (unit, acceptance) for story9
+ - Starting with [story10](https://github.com/collective/collective.ifttt/issues/25)
