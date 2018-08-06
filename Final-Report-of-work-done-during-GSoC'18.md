@@ -6,9 +6,9 @@ I spent this summer developing [collective.ifttt](https://github.com/collective/
 
 ### Solution Proposed
 
-### Tasks completed
+### Tasks Completed
 
-### Open Issues and Missing work
+### Open Issues and Missing Work
 
 ### Documentation
 
@@ -16,11 +16,11 @@ I spent this summer developing [collective.ifttt](https://github.com/collective/
 
 # Miscellaneous
 
-### Challenges faced
+### Challenges Faced
 
 ### Learnings from Plone Environment
 
-### Organisational details
+### Organizational Details
 
 ### Acknowledgement
 At last, I would like to thank my mentors Sally Kleinfeldt, Asko Soukka, T. Kim Nguyen and Nejc; plone GSoC admin Cris Ewing and the plone community for guiding me through the project helping me rectify my mistakes and most importantly maintaining a friendly and positive atmosphere within the community.
