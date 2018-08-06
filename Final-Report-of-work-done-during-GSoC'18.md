@@ -1,4 +1,4 @@
-I spent this summer developing [collective.ifttt](https://github.com/collective/collective.ifttt) add-on For Plone Organisation, under Google Summer OF Code 2018 programme.
+I spent this summer developing [collective.ifttt](https://github.com/collective/collective.ifttt) add-on For Plone Organisation, under Google Summer of Code 2018 programme.
 
 # About collective.ifttt
 
