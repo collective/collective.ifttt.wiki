@@ -5,7 +5,7 @@
 - Implementation and testing for Story [15](https://github.com/collective/collective.ifttt/issues/59)
 - Code refactoring
 
-##Learnings
+## Learnings
 -  Easyform and it's actions
 
 ## Plans for next week
