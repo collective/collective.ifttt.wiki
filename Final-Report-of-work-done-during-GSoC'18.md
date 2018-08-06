@@ -18,11 +18,11 @@ First of all, I would like to thank my mentors Sally Kleinfeldt, Asko Soukka, T.
 
 ***
 
-## Challenges faced
+### Challenges faced
 
-## Learnings from Plone Environment
+### Learnings from Plone Environment
 
-## Organisational details
+### Organisational details
 
-## What Now?
+### What Now?
 I plan to contribute to Plone in my free time even after GSoC. Plone is already considered as one of the best CMS. If more time and work is put into its development, it can achieve much greater heights.
