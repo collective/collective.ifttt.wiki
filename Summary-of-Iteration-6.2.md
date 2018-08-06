@@ -11,6 +11,6 @@
 ## Plans for next week
 - Documentation update for Story [15](https://github.com/collective/collective.ifttt/issues/59)
 - Code cleanup
-- Final Report for Google of work done during GSoC period
+- Final Report for Google of work done during GSoC'18 period
 - Implementing changes based on feedback
 - Final review
