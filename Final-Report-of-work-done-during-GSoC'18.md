@@ -22,8 +22,10 @@ I spent this summer developing [collective.ifttt](https://github.com/collective/
 
 ### Organizational Details
 
-### Acknowledgement
+*** 
+
+## Acknowledgement
 At last, I would like to thank my mentors Sally Kleinfeldt, Asko Soukka, T. Kim Nguyen and Nejc; plone GSoC admin Cris Ewing and the plone community for guiding me through the project helping me rectify my mistakes and most importantly maintaining a friendly and positive atmosphere within the community.
 
-### What Now?
+## What Now?
 I plan to contribute to Plone in my free time even after GSoC. Plone is already considered as one of the best CMS. If more time and work is put into its development, it can achieve much greater heights.
