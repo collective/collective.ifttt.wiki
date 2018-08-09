@@ -34,7 +34,7 @@ This solution can be further used as a template to connect with other specific w
 
 ### Features Added
 
-Below is a brief of the implemented features. To view in-depth discussions and implementation progress of individal features, one can go through the provided link of feature story as issues on github. There were total 27 closed Prs to accomplish the work.
+Below is a brief of the implemented features. To view in-depth discussions and implementation progress of individal features, one can go through the provided link of feature story as issues on github. There were total 27 merged Prs to accomplish the work.
 
 |Feature | Description | Implementation Detail | Code Links |
 | ---- | ---  | --- | --- |
