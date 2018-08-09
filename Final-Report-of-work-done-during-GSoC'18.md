@@ -80,6 +80,17 @@ This idea was first proposed by T. Kim Nguyen on [community forum](https://commu
 
 ### Organizational Details
 
+Every alternate week, Monday to Friday we (I and mentors) did a standup meeting at UTC 5:30 on Hangouts for the entire coding period with the following agenda:
+
+ - What I did the previous day?
+ - What I plan for next day?
+ - Are there any blockers? If yes, mentors will help to resolve them.
+
+All of our Standup meeting notes have been logged into [Google Sheet](https://docs.google.com/spreadsheets/d/1fiSdPJ0Iw7LCXNWUbzoGP7nEwE_tQy_v6wj3n538z7c/edit?usp=sharing).
+
+At the start of every week, I share a summary from last week with the Plone community which contains *progress report*, *learnings* and *plans for next week*. This helps me to keep my work visible within the community.
+They are available at [wiki](https://github.com/collective/collective.ifttt/wiki), if someone likes to review them anytime.
+
 *** 
 
 ## Acknowledgement
