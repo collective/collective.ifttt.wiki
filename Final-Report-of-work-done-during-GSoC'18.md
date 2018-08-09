@@ -54,10 +54,6 @@ Below is a brief of the implemented features. To view in-depth discussions and i
 | [IFTTT Easyform Adapter](https://github.com/collective/collective.ifttt/issues/59) | Ability for admins to  add an IFTTT Adapter to a collective.easyform Form Folder. On form submit it should send a trigger to IFTTT. | Registered IFTTT action to Easyforms and added new form interface for same. Implemented new IFTTTActionExecutor() to handle the events on successfull easyform submission. | [Pr62](https://github.com/collective/collective.ifttt/pull/62) |
 | [Release to Pypi](https://github.com/collective/collective.ifttt/issues/61) | A Plone integrator should be able to add collective.ifttt easily to buildout. | Used zest.releaser to release V1.0 on pypi and shared maintenance permission with user `collective` |  [V1.0](https://pypi.org/project/collective.ifttt/) |
 
-### Open Issues and Missing Work
-
-As of now this project only covers Plone acting as an IFTTT trigger, not an IFTTT action. To support incoming requests from IFTTT to Plone we would need to implement OAuth2 and an IFTTT specific HTTP API, we decided this was out of scope. But this could be an idea for next year's GSoC.
-
 ### Documentation
 
 Usage and theoretical details of each feature have been documented using `sphinx generator` and deployed [here](http://collectiveifttt.readthedocs.io/en/latest/) under the hood of `Read the Docs`.
@@ -69,6 +65,10 @@ We have enabled [Travis-Ci](https://travis-ci.org/collective/collective.ifttt) a
 
 All the added features of this project have been covered with `unit and acceptance` tests to ensure end to end integrity.
 At the end of the coding period, the project have  **89% code coverage**  as ensured by coveralls.
+
+### Missing Work
+
+As of now this project only covers Plone acting as an IFTTT trigger, not an IFTTT action. To support incoming requests from IFTTT to Plone we would need to implement OAuth2 and an IFTTT specific HTTP API, we (I and mentors) decided this was out of scope. But this could be an idea for next year's GSoC.
 
 # Miscellaneous
 
