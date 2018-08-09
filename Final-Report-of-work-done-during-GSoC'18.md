@@ -72,11 +72,26 @@ As of now this project only covers Plone acting as an IFTTT trigger, not an IFTT
 
 # Miscellaneous
 
-### Challenges Faced
+### My Learnings
 
-### Learnings and Discussions within Plone Environment
+It's been my second year with OSS and being part of the Plone community. So other than getting more familiar and comfortable with Plone environment, there are few more learnings which drove me towards profficiency, few of them I would like to list below:
 
-This idea was first proposed by T. Kim Nguyen on [community forum](https://community.plone.org/t/gsoc-2018-ideas-ifttt-plugin/5299).
+- Best coding practices under Python environment
+- Development alongside CI
+- Benefits from planning poker mechanism
+- Workflow of sphinx documentation and buildup at readthedocs.org
+- Writing acceptance tests using Selenium Library
+- Creation of IFTTT applets
+- Besting practices with PyCharm especially for Python projects
+- Version Release at Pypi
+
+### Discussions with community
+
+This idea was first proposed by T. Kim Nguyen on [community forum](https://community.plone.org/t/gsoc-2018-ideas-ifttt-plugin/5299) where we had some interesting discussion along with other community members. That thread layed the foundation of this idea.
+
+Later, I initiated a few more threads at forum to discuss blockers with community and seeking their help, they are:
+- Locating entry point to a certain implementation using registered views on .zcml, [link](https://community.plone.org/t/dynamic-creation-of-content-rules/6705/3) to forum topic
+- Help with Pycharm, [link](https://community.plone.org/t/need-help-to-find-declarations-on-pycharm/6726) to forum topic
 
 ### Organizational Details
 
@@ -95,9 +110,9 @@ They are available at [wiki](https://github.com/collective/collective.ifttt/wiki
 
 ## Acknowledgement
 
-First, I would like to thank my mentors Sally Kleinfeldt, Asko Soukka, T. Kim Nguyen and Nejc Zupan; plone GSoC admin Cris Ewing and the plone community for guiding me through the project helping me rectify my mistakes and most importantly maintaining a friendly and positive atmosphere within the community.
+I would like to thank my mentors - Sally Kleinfeldt, Asko Soukka, T. Kim Nguyen and Nejc Zupan. This project would not have been successful without their guidance and constant support. I would also like to extend my gratitude to Plone GSoC admin Cris Ewing and to the entire Plone community for making it a cherishable experience.
 
-Lastly , I would also like to thank Jeff Bowman from Mountaineers.org to help reviewing documentation on Plone RSS feeds.
+Lastly, I thank Jeff Bowman from Mountaineers.org for helping me review the documentation on Plone RSS feeds.
 
 ## What Now?
-I plan to contribute to Plone in my free time even after GSoC. Plone is already considered as one of the best CMS. If more time and work is put into its development, it can achieve much greater heights.
+I plan to continue contributing to Plone even after completing the GSoC. I would love to take on more responsibilities and initiatives in the Plone community and help us achieve greater heights.
