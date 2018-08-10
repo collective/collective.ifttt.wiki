@@ -74,7 +74,7 @@ As of now this project only covers Plone acting as an IFTTT trigger, not an IFTT
 
 ### My Learnings
 
-It's been my second year with OSS and being part of the Plone community. So other than getting more familiar and comfortable with Plone environment, there are few more learnings which drove me towards profficiency, few of them I would like to list below:
+It's been my second year with OSS and being part of the Plone community. So besides getting more familiar and comfortable with Plone environment, there were few more learnings which drove me towards profficiency, few of them I would like to list below:
 
 - Best coding practices under Python environment
 - Development alongside CI
