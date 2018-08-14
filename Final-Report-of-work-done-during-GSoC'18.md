@@ -5,7 +5,7 @@ Below is the summary of the project and the work done.
 
 [Link](https://pypi.org/project/collective.ifttt/) to Pypi project. We have released V1.0 of the add-on this summer.
 
-[Link](https://github.com/collective/collective.ifttt/pulls?q=is%3Apr+author%3AShriyanshagro+is%3Aclosed+sort%3Acreated-asc) to Pull Requests authored by me during GSoC'18 period.
+[Link](https://github.com/collective/collective.ifttt/pulls?q=is%3Apr+author%3AShriyanshagro+is%3Aclosed+sort%3Acreated-asc) to the Pull Requests authored by me during the GSoC'18 period.
 
 # About collective.ifttt
 
@@ -34,7 +34,7 @@ This solution can be further used as a template to connect with other specific w
 
 ### Features Added
 
-Below is a brief of the implemented features. To view in-depth discussions and implementation progress of individal features, one can go through the provided link of feature story as issues on github. There were total 27 merged Prs to accomplish the work.
+Below is a brief of the implemented features. To view in-depth discussions and implementation progress of individal features, one can go through the provided link of feature story as issues on github. There were total 30 merged Prs to accomplish the work.
 
 |Feature | Description | Implementation Detail | Code Links |
 | ---- | ---  | --- | --- |
@@ -53,6 +53,8 @@ Below is a brief of the implemented features. To view in-depth discussions and i
 | [Manage IFTTT Triggers](https://github.com/collective/collective.ifttt/issues/49) | Admins can manage or delete existing IFTTT Triggers when required | Added a form interface to do so. Defined marker interface for all IFTTT content rules at the time of creation to distinguish them from other content rules.  | [Pr56](https://github.com/collective/collective.ifttt/pull/56) [Pr60](https://github.com/collective/collective.ifttt/pull/60) [Pr63](https://github.com/collective/collective.ifttt/pull/63) |
 | [IFTTT Easyform Adapter](https://github.com/collective/collective.ifttt/issues/59) | Ability for admins to  add an IFTTT Adapter to a collective.easyform Form Folder. On form submit it should send a trigger to IFTTT. | Registered IFTTT action to Easyforms and added new form interface for same. Implemented new IFTTTActionExecutor() to handle the events on successfull easyform submission. | [Pr62](https://github.com/collective/collective.ifttt/pull/62) |
 | [Release to Pypi](https://github.com/collective/collective.ifttt/issues/61) | A Plone integrator should be able to add collective.ifttt easily to buildout. | Used zest.releaser to release V1.0 on pypi and shared maintenance permission with user `collective` |  [V1.0](https://pypi.org/project/collective.ifttt/) |
+| [Working Example](https://github.com/collective/collective.ifttt/issues/73) | A working example of add-on to make it understandable for users | Added a documentation on working example of this addon | [Pr78](https://github.com/collective/collective.ifttt/pull/78) 
+| Code cleanup and Bug Fixes | This was the final touch to V1.0 based on the feedback from mentors | Fixed few bugs which enhance end-to-end User experience.  | [Pr74](https://github.com/collective/collective.ifttt/pull/74) [Pr72](https://github.com/collective/collective.ifttt/pull/72) | 
 
 ### Documentation
 
@@ -74,22 +76,23 @@ As of now this project only covers Plone acting as an IFTTT trigger, not an IFTT
 
 ### My Learnings
 
-It's been my second year with OSS and being part of the Plone community. So besides getting more familiar and comfortable with Plone environment, there were few more learnings which drove me towards profficiency, few of them I would like to list below:
+It's been my second year with OSS and being part of the Plone community. So besides getting much more comfortable with Plone environment, there were few other learnings which advance me in Open Source World, few of them I would like to list below:
 
 - Best coding practices under Python environment
-- Development alongside CI
+- Learning of development alongside CI
 - Benefits from planning poker mechanism
 - Workflow of sphinx documentation and buildup at readthedocs.org
 - Writing acceptance tests using Selenium Library
 - Creation of IFTTT applets
 - Besting practices with PyCharm especially for Python projects
-- Version Release at Pypi
+- Version maintenance at Pypi
+- Achieving high test and document coverage
 
 ### Discussions with community
 
-This idea was first proposed by T. Kim Nguyen on [community forum](https://community.plone.org/t/gsoc-2018-ideas-ifttt-plugin/5299) where we had some interesting discussion along with other community members. That thread layed the foundation of this idea.
+This idea was first proposed by T. Kim Nguyen on [community forum](https://community.plone.org/t/gsoc-2018-ideas-ifttt-plugin/5299) where we had some interesting discussion along with other community members. That thread layed the foundation of this idea.the 
 
-Later, I initiated a few more threads at forum to discuss blockers with community and seeking their help, they are:
+Later, I initiated a few more threads at forum to discuss project's blockers with community and seeking their help, they are:
 - Locating entry point to a certain implementation using registered views on .zcml, [link](https://community.plone.org/t/dynamic-creation-of-content-rules/6705/3) to forum topic
 - Help with Pycharm, [link](https://community.plone.org/t/need-help-to-find-declarations-on-pycharm/6726) to forum topic
 
