@@ -1,6 +1,8 @@
 I spent this summer developing [collective.ifttt](https://github.com/collective/collective.ifttt) add-on For Plone Organisation, under Google Summer of Code 2018 programme.
 Below is the summary of the project and the work done.
 
+This project has been voted the [#1 Plone add-on](https://community.plone.org/t/plone-and-ifttt-com-if-this-then-that/) of 2018 at the Tokyo conference!
+
 # Get Code
 
 [Link](https://pypi.org/project/collective.ifttt/) to Pypi project. We have released V1.0 of the add-on this summer.
