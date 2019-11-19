@@ -32,6 +32,18 @@ At present, Plone has content rules to accomplish such use-cases but with additi
 Integrating it with IFTTT.com in this project is used as an illustration of the underlying problem which makes it really easy for users to create IFTTT triggers in Plone without having any understanding of `content rules`. 
 This solution can be further used as a template to connect with other specific webhooks such as [Zapier](https://zapier.com/).
 
+### Team
+
+Shriyansh (@shriyanshagro)  - IST (UTC +5:30).
+
+Asko (@datakurre) - UTC+3 (EEST, East European Summer Time).
+
+Kim (@tkimnguyen) - US Central Time
+
+Nejc (@zupo) - Canary Islands in the WEST timezone (UTC +1),
+
+Sally (@skleinfeldt)  - US Eastern, UTC -4
+
 # Code Overview
 
 ### Features Added
